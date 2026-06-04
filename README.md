@@ -5,7 +5,7 @@ Repositorio de prácticas y ejercicios de automatización de pruebas utilizando 
 El objetivo del proyecto es aplicar conceptos fundamentales de testing automatizado sobre aplicaciones web, utilizando buenas prácticas para la escritura, organización y ejecución de pruebas end-to-end.
 
 # TRELLO de Reporte de BUGS
-En este link se puede ver el reporte de bugs realizados para la actividad de la clase numero 5 de la Cohorte de QA Automatization. 
+- En este link se puede ver el reporte de bugs realizados para la actividad de la clase numero 5 de la Cohorte de QA Automatization. 
 https://trello.com/b/YwFtfTeG/qa-automatization-2026 
 ---
 
